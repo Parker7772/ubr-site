@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UBR - União dos Brutos da Rodagem</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: #000;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* FUNDO COM CAMINHÃO */
+.hero {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7') no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  top: 0;
+  left: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  animation: fadeIn 2s ease-in-out;
+}
+
+h1 {
+  font-size: 48px;
+  color: #ff0000;
+}
+
+p {
+  font-size: 18px;
+}
+
+/* BOTÃO DISCORD */
+.btn {
+  margin-top: 20px;
+  padding: 15px 30px;
+  background: linear-gradient(45deg, #ff0000, #990000);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px red;
+}
+
+/* CARDS */
+.container {
+  padding: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.card {
+  background: #111;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  border-left: 5px solid red;
+  animation: slideUp 1s ease;
+}
+
+h2 {
+  color: #ff3333;
+}
+
+/* ANIMAÇÕES */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);} 
+  to {opacity: 1; transform: translateY(0);} 
+}
+
+@keyframes slideUp {
+  from {opacity: 0; transform: translateY(40px);} 
+  to {opacity: 1; transform: translateY(0);} 
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #000;
+  border-top: 2px solid red;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <div class="hero-content">
+    <h1>UBR 🚛</h1>
+    <p>União dos Brutos da Rodagem</p>
+    <p>Comboio organizado • Estrada dominada</p>
+
+    <!-- COLOQUE SEU LINK DO DISCORD -->
+    <button class="btn" onclick="window.location.href='https://discord.gg/RVZhajzVm5'">
+      Entrar no Discord
+    </button>
+  </div>
+</div>
+
+<div class="container">
+
+<div class="card">
+<h2>📜 Regras de Comboio</h2>
+<p>• Respeito sempre</p>
+<p>• Proibido ultrapassar o líder</p>
+<p>• Distância segura obrigatória</p>
+<p>• Velocidade definida pelo líder</p>
+<p>• Comunicação no comboio</p>
+<p>• Proibido trollar ou bater</p>
+<p>• Direção realista (simulação)</p>
+<p>• Paradas organizadas</p>
+<p>• Respeito à hierarquia</p>
+<p>• Avisar acidentes</p>
+</div>
+
+<div class="card">
+<div class="card">
+<h2>🏢 Empresa no TruckBook (Euro Truck)</h2>
+<p>
+A UBR funciona como uma empresa virtual dentro do TruckBook, uma plataforma que registra e organiza as atividades dos motoristas no Euro Truck Simulator 2.
+</p>
+
+<p>
+Cada membro da UBR pode vincular seu perfil ao TruckBook para registrar automaticamente suas viagens, cargas transportadas e quilômetros rodados.
+</p>
+
+<p>
+📊 <strong>O que o TruckBook permite:</strong><br>
+• Registrar entregas realizadas<br>
+• Acompanhar quilômetros rodados<br>
+• Ver ranking de motoristas<br>
+• Controlar atividades da equipe<br>
+• Participar de eventos e comboios oficiais
+</p>
+
+<p>
+🚛 <strong>Como funciona na UBR:</strong><br>
+• Cada motorista representa a UBR nas entregas<br>
+• Quanto mais você roda, mais a empresa cresce<br>
+• Participação em comboios aumenta a atividade
+</p>
+
+<p>
+Nosso objetivo é manter a UBR ativa, organizada e entre as melhores empresas virtuais do TruckBook.
+</p>
+</div>
+
+<div class="card">
+<h2>🔥 Sobre a UBR</h2>
+<p>
+A União dos Brutos da Rodagem não é só um grupo — é uma irmandade.
+Aqui cada membro representa respeito, parceria e compromisso com a estrada.
+</p>
+</div>
+
+</div>
+
+<div class="container">
+<div class="card">
+<h2>🏆 Ranking de Motoristas (UBR)</h2>
+<p>Atualização automática simulada (pode integrar com TruckBook futuramente)</p>
+
+<table style="width:100%; border-collapse: collapse;">
+<tr style="background:#222;">
+<th style="padding:10px; border:1px solid #333;">Posição</th>
+<th style="padding:10px; border:1px solid #333;">Motorista</th>
+<th style="padding:10px; border:1px solid #333;">KM Rodados</th>
+</tr>
+<tr>
+<td style="padding:10px; border:1px solid #333;">🥇 1º</td>
+<td style="padding:10px; border:1px solid #333;">Bruto_01</td>
+<td style="padding:10px; border:1px solid #333;">12.540 km</td>
+</tr>
+<tr>
+<td style="padding:10px; border:1px solid #333;">🥈 2º</td>
+<td style="padding:10px; border:1px solid #333;">RodagemMaster</td>
+<td style="padding:10px; border:1px solid #333;">10.230 km</td>
+</tr>
+<tr>
+<td style="padding:10px; border:1px solid #333;">🥉 3º</td>
+<td style="padding:10px; border:1px solid #333;">DieselKing</td>
+<td style="padding:10px; border:1px solid #333;">8.900 km</td>
+</tr>
+</table>
+
+<p style="margin-top:15px; font-size:14px; color:#aaa;">
+💡 Em breve integração real com TruckBook para atualização automática dos dados.
+</p>
+</div>
+</div>
+
+<footer>
+<p>© 2026 UBR - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
